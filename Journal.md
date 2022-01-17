@@ -1,5 +1,5 @@
 # (1) Account Setup
-*Setting Up Git Repo
+* Setting Up Git Repo
 > Done
 
 
