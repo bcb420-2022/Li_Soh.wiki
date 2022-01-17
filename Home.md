@@ -1,6 +1,8 @@
 # My Humble Wiki Homepage
 
-##Content
+
+
+## Content
 
 * Journal
 
