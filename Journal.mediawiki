@@ -1,3 +1,7 @@
+<div class="b1">
+<div style="text-align: center;">My Humble Journal</div>
+</div>
+
 ==(1) Account Setup==
 ;Setting Up Git Repo
 : Done
