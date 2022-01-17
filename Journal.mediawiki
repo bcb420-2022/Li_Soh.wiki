@@ -1,0 +1,9 @@
+==(1) Account Setup==
+;Setting Up Git Repo
+: Done
+
+{{Smallvspace}}
+
+==(2) Docker Setup==
+;Download Docker
+:Done
