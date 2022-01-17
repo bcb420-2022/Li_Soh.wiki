@@ -1,15 +1,8 @@
-<div class="b1">
-<div style="text-align: center;">My Humble Wiki Homepage</div>
-</div>
+# My Humble Wiki Homepage
 
-__TOC__
+##Content
 
-==(1) Account Setup==
-;Setting Up Git Repo
-: Done
+* Journal
 
-{{Smallvspace}}
+* Insights
 
-==(2) Docker Setup==
-;Download Docker
-:Done
