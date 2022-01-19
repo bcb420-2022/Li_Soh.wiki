@@ -34,3 +34,12 @@ barplot()
 boxplot()
 ```
  * Defining colors Eg. `col = c("red", "green")`
+
+
+# (4) Abstraction and Storing Data
+> Familiar with the types of abstractions from BCH441 (graph, tuples/ matrices of coordinates, ERD, ontology)
+An example of an Entity-Relationship Diagram (ERD):
+![alt text](https://github.com/bcb420-2022/Li_Soh/blob/main/ERD_Protein.png "ERD of a protein")
+
+
+
