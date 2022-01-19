@@ -33,4 +33,4 @@ stem()
 barplot()
 boxplot()
 ```
- * Defining colors Eg. 'col = c("red", "green")'
+ * Defining colors Eg. `col = c("red", "green")`
