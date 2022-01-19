@@ -42,7 +42,7 @@ boxplot()
 <img src="https://github.com/bcb420-2022/Li_Soh/blob/main/ERD_Protein.png" width="500" />
 
 * Abstraction of an information system/ database [Source](https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf):
-<img src="https://imgur.com/KZiFy6t" width="500" />
+<img src="https://imgur.com/KZiFy6t.jpg" width="500" />
 
 
 
