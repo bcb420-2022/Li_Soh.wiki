@@ -14,6 +14,23 @@
 
 > Already installed Rstudio
 * Already familiar with: 
-** Vector
-** List
-** Matrix
+ * Vector
+ * List
+ * Matrix
+ * Subsetting
+ * Git Control
+ * Data frame
+ * Control structures (for loops, while loops)
+ * R functions
+
+* Reviewing R plots
+```r
+plot()
+pie()
+hist()
+stripchart()
+stem()
+barplot()
+boxplot()
+```
+ * Defining colors Eg. 'col = c("red", "green")'
